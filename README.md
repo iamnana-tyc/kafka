@@ -13,7 +13,6 @@ The system consists of:
 
 This project focuses not just on “making Kafka work”, but on understanding how Kafka behaves in real-world scenarios, including configuration, serialization, and runtime behavior.
 
----
 
 ## 🚀 Features
 
@@ -27,7 +26,6 @@ This project focuses not just on “making Kafka work”, but on understanding h
 * Manual topic management via Kafka CLI
 * Docker-based Kafka & Zookeeper setup
 
----
 
 ## 🧠 Key Kafka Concepts Demonstrated
 
@@ -47,7 +45,6 @@ Producer → Kafka Topic → Consumer
 
 This decouples services and allows them to evolve independently.
 
----
 
 ### 2. Producer → Topic → Consumer Flow
 
@@ -55,7 +52,6 @@ This decouples services and allows them to evolve independently.
 * Kafka stores and distributes messages
 * Consumer groups subscribe and process events
 
----
 
 ### 3. Consumer Groups & Message Distribution
 
@@ -71,7 +67,6 @@ This demonstrates:
 * Each **consumer group receives all messages independently**
 * Kafka supports **horizontal scaling** by distributing messages within a group
 
----
 
 ### 4. JSON Serialization & Deserialization
 
@@ -84,7 +79,6 @@ This enables seamless conversion:
 Java Object → JSON → Java Object
 ```
 
----
 
 ### 5. Fault Tolerance in Consumers
 
@@ -99,7 +93,6 @@ ensures that:
 * Consumers do not crash on malformed messages
 * Errors can be handled gracefully
 
----
 
 ### 6. DTO-Based Messaging (Data Contracts)
 
@@ -111,7 +104,6 @@ This highlights an important concept:
 
 In this project, the class is duplicated in both services, which works but introduces tight coupling.
 
----
 
 ## ⚠️ Important Learning: Topic Management & Configuration Drift
 
@@ -164,7 +156,6 @@ Kafka does not enforce strict coupling between:
 
 This is powerful, but requires careful management in real systems.
 
----
 
 ## 🔑 Additional Observations & Learnings
 
@@ -183,7 +174,6 @@ This means:
 
 In real systems, a key (e.g., `riderId`) should be used.
 
----
 
 ### Infrastructure Awareness
 
@@ -195,7 +185,7 @@ kafka-topics --list --bootstrap-server localhost:9092
 
 This reinforces that Kafka is stateful and behavior depends on runtime environment.
 
----
+
 
 ### Serialization Pitfalls
 
@@ -206,7 +196,6 @@ This highlights that:
 * Serialization is critical in Kafka systems
 * Producer and Consumer must align in configuration and structure
 
----
 
 ## 🏗️ Architecture Overview
 
