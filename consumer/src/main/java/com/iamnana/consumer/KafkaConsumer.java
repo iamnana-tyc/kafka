@@ -14,4 +14,10 @@ public class KafkaConsumer {
     public void listen2(String message){
         System.out.println("Received message 2: " + message);
     }
+
+    @KafkaListener(topics = "my-topic-new", groupId = "my-new-group-rider")
+    public void listenToRider(RiderLocation location){
+        System.out.println("Received Location 2: " + location.getRiderId() + " : " +
+                location.getLogitude() + " : " + location.getLatitude());
+    }
 }
